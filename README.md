@@ -1,2 +1,2 @@
 # certificacao_ct-gen-ai
-Principais anotações e práticas que eu fui realizando durante o período (de 24/03 a 13/04/2026) da CT-GenAI (Certificação de Testes Nível Especialista - Testes com Inteligência Artificial Generativa)
+Principais anotações e práticas que eu fui realizando durante o período (de 24/03 a 13/04/2026) da [CT-GenAI](https://bcr.bstqb.org.br/cert?field_certificado_numero_value=26-CT-GenAI-15419-BR) (Certificação de Testes Nível Especialista - Testes com Inteligência Artificial Generativa), com base também no que foi aprendido no curso preparatório da [Conecte Treinamento e Serviços Ltda](https://www.linkedin.com/company/conecte-treinamento-e-servi%C3%A7os-ltda) (12/01 a 23/01/2026)
